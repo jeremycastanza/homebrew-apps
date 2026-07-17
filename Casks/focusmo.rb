@@ -9,7 +9,7 @@ cask "focusmo" do
   homepage "https://focusmo.app/"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Focusmo.app"
 
